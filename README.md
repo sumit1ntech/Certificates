@@ -16,7 +16,7 @@ A collection of certificates and job simulation experiences I've completed as pa
 - 🔍 Forensic Technology
 - 💼 Practical Data Analytics Tasks
 
-📄 **[View Certificate](./Deloitte-Data-Analytics-Job-Simulation.pdf)**
+📄 **[View Certificate](./SumitDeloitte.pdf)**
 
 ---
 
