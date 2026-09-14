@@ -35,7 +35,7 @@ A collection of certificates and job simulation experiences I've completed as pa
 - 📖 Data Storytelling
 - 🧠 AI-Driven Collections Strategy
 
-📄 **[View Certificate](./TATA-GenAI-Data-Analytics-Job-Simulation.pdf)**
+📄 **[View Certificate](./SumitTATA.pdf)**
 
 ---
 
