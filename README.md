@@ -39,6 +39,23 @@ A collection of certificates and job simulation experiences I've completed as pa
 
 ---
 
+## 🛡️ TDO — CyberCon 2026 Seminar
+
+**Certificate of Participation**  
+📅 **November 28, 2026**  
+🏷️ **TDO Tech Education Pvt. Ltd.**  
+📍 **Srijani Auditorium, Durgapur**
+
+### Skills & Areas Covered
+
+- 🔐 Cyber Security Awareness
+- 📚 Learning & Professional Development
+- 🤝 Active Seminar Participation
+
+📄 **[View Certificate](./TDO%20Seminar.pdf)**
+
+---
+
 ## 🧠 Skills Demonstrated
 
 | Skill | Experience |
@@ -52,6 +69,7 @@ A collection of certificates and job simulation experiences I've completed as pa
 | Generative AI | ✅ |
 | Forensic Technology | ✅ |
 | AI-Driven Strategy | ✅ |
+| Cyber Security Awareness | ✅ |
 
 ---
 
@@ -61,15 +79,16 @@ A collection of certificates and job simulation experiences I've completed as pa
 certificates/
 │
 ├── README.md
-├── Deloitte-Data-Analytics-Job-Simulation.pdf
-└── TATA-GenAI-Data-Analytics-Job-Simulation.pdf
+├── SumitDeloitte.pdf
+├── SumitTATA.pdf
+└── TDO Seminar.pdf
 ```
 
 ---
 
 ## 🚀 About
 
-These certificates represent practical job simulation experiences completed through **Forage**, providing exposure to realistic tasks involving data analytics, artificial intelligence, business reporting, and technology.
+These certificates represent practical job simulation experiences completed through **Forage** as well as seminar participation with **TDO Tech Education Pvt. Ltd.**, providing exposure to realistic tasks involving data analytics, artificial intelligence, business reporting, cyber security, and technology.
 
 I am continuously developing my skills in:
 
